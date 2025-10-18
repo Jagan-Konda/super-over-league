@@ -1,0 +1,24 @@
+/* Write your code here. */
+.bg-container {
+  background-color: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.heading {
+  text-align: center;
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 36px;
+}
+.image-container {
+  display: flex;
+
+  min-width: 90%;
+  max-width: 400px;
+}
+
+.image {
+  min-width: 45%;
+}
